@@ -1,0 +1,5 @@
+# MATLAB and Octave leftovers
+*.asv
+*.m~
+*.autosave
+octave-workspace
